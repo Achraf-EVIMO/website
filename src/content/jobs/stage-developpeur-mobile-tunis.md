@@ -15,7 +15,7 @@ applySubject: Candidature - Stage Développeur Mobile EVIMO One
 tallyUrl: https://tally.so/r/5XZoGN
 tallyOption: "Stage développeur mobile : application terrain EVIMO One (Tunisie, full remote)"
 order: 2
-published: true
+published: false
 ---
 
 ## Qui sommes-nous

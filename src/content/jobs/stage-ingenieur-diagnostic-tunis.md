@@ -15,7 +15,7 @@ applySubject: Candidature - Stage Ingénieur Diagnostic Bornes IRVE
 tallyUrl: https://tally.so/r/5XZoGN
 tallyOption: "Stage ingénieur : détection et diagnostic des pannes de bornes (Tunisie, full remote)"
 order: 1
-published: true
+published: false
 ---
 
 ## Qui sommes-nous
