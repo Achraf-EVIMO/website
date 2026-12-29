@@ -15,7 +15,7 @@ applySubject: Candidature - Stage Commercial IRVE
 tallyUrl: https://tally.so/r/5XZoGN
 tallyOption: "Stage commercial : développement auprès des syndicats d'énergie et des opérateurs de bornes (Paris)"
 order: 2
-published: true
+published: false
 ---
 
 ## Qui sommes-nous

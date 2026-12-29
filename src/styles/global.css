@@ -294,6 +294,7 @@ p { margin: 0; }
 .jobrow .go svg { width: 16px; height: 16px; transition: transform 200ms var(--ease); }
 .jobrow .m { display: none; }
 .jobrow[hidden] { display: none; }
+.jobtable .empty { margin: 0; padding: 26px 28px; color: var(--muted); }
 .jobrow.spontaneous { grid-template-columns: minmax(0, 1fr) auto; background: var(--accent-soft); border-bottom: 0; padding: 24px 28px; }
 .jobrow.spontaneous b { color: var(--ink); font-size: 17px; }
 .jobrow.spontaneous .muted { display: block; font-size: 14.5px; margin-top: 2px; }
